@@ -5,3 +5,4 @@ pytz
 python-dotenv
 datetime
 db-sqlite3
+colorama
